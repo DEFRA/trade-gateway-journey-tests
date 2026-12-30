@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/dotnet/sdk:10.0-alpine AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0-alpine AS build
 
 WORKDIR /app
 
@@ -16,7 +16,7 @@ FROM build AS publish
 
 RUN dotnet publish tests/Journey -c Release -o /app/publish
 
-FROM mcr.microsoft.com/dotnet/sdk:10.0-alpine AS final
+FROM mcr.microsoft.com/dotnet/sdk:11.0-alpine AS final
 
 RUN apk add --no-cache aws-cli
 

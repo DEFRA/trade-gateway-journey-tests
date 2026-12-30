@@ -11,7 +11,7 @@ Journey tests for Trade Gateway services.
 
 Install the following:
 
-- [.NET 10 (SDK)](https://dotnet.microsoft.com/)
+- [.NET 11 (SDK)](https://dotnet.microsoft.com/)
 - [Docker](https://docs.docker.com/engine/) (optional)
 
 ### Environment variables
